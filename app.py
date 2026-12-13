@@ -13,7 +13,7 @@ DATABASE = "recipes.db"
 
 app = Flask(__name__)
 
-
+# Standard New-Connection per Request
 def get_db():
     if "db" not in g:
         g.db = sqlite3.connect(DATABASE)
