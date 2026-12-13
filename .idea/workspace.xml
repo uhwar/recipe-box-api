@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="fa73d84f-0526-417b-a305-e399372fbb26" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/security_notes.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/init_db.py" beforeDir="false" afterPath="$PROJECT_DIR$/init_db.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="13" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;uhwar&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/uhwar/recipe-box-api.git&quot;,
+    &quot;accountId&quot;: &quot;628a382c-28fa-4bcd-a22d-d2118070c64c&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000003851432473" />
+      <entry key="S5" value="1.0040688994234142" />
+      <entry key="S10" value="1.0907248886589813" />
+      <entry key="S30" value="2.2408327729974005" />
+      <entry key="S60" value="5.354830575019981" />
+      <entry key="M2" value="11.001970807354626" />
+      <entry key="M5" value="20.335873769456395" />
+      <entry key="M10" value="36.545122068534894" />
+      <entry key="M15" value="53.382800024770205" />
+      <entry key="M30" value="87.92823677826325" />
+      <entry key="H1" value="117.60890388485225" />
+      <entry key="H2" value="137.2388622699003" />
+      <entry key="H4" value="148.55104227656935" />
+      <entry key="D1" value="158.8413840148852" />
+      <entry key="W1" value="160.68950793757026" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="1.82485434964466E-309" />
+      <entry key="S5" value="3.1951502309699464E-124" />
+      <entry key="S10" value="1.7874983163544361E-62" />
+      <entry key="S30" value="2.6146599449617418E-21" />
+      <entry key="S60" value="5.113374565745934E-11" />
+      <entry key="M2" value="7.15078636636973E-6" />
+      <entry key="M5" value="0.008744631669348846" />
+      <entry key="M10" value="0.09351273533240717" />
+      <entry key="M15" value="0.20602211461260386" />
+      <entry key="M30" value="0.4538965902191864" />
+      <entry key="H1" value="0.6737184799448399" />
+      <entry key="H2" value="0.8208035574635631" />
+      <entry key="H4" value="0.9059820955535282" />
+      <entry key="D1" value="0.9836787037098316" />
+      <entry key="W1" value="0.9976519102472851" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="3.3906657454169093E-6" />
+      <entry key="MS500" value="0.08054841440531346" />
+      <entry key="S2" value="0.5327389596826426" />
+      <entry key="S5" value="0.7808266149248412" />
+      <entry key="S10" value="0.9659602794926104" />
+      <entry key="S30" value="2.1825470617438762" />
+      <entry key="S60" value="5.319399123738033" />
+      <entry key="M2" value="10.98180399876036" />
+      <entry key="M5" value="20.33556661429921" />
+      <entry key="M10" value="36.633261298871325" />
+      <entry key="M15" value="53.58464216438651" />
+      <entry key="M30" value="88.37943393170433" />
+      <entry key="H1" value="118.28101314842193" />
+      <entry key="H2" value="138.0587759040154" />
+      <entry key="H4" value="149.45655490683487" />
+      <entry key="D1" value="159.8249807670104" />
+      <entry key="W1" value="161.68714804543436" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NQv25yF7xtgHU64fyi9N2MEaUy" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager">
+    <configuration name="app" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="recipe-box-api" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.app" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="fa73d84f-0526-417b-a305-e399372fbb26" name="Changes" comment="" />
+      <created>1797191896151</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797191896151</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
