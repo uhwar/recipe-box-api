@@ -6,7 +6,7 @@ That is the point: you will add both, lesson by lesson, in Units 2 and 3.
 """
 
 import sqlite3
-
+from werkzeug.security import generate_password_hash, check_password_hash
 from flask import Flask, g, jsonify, request
 
 DATABASE = "recipes.db"
@@ -43,6 +43,65 @@ def recipe_to_dict(row):
 def hello():
     return jsonify({"message": "Recipe Box API", "recipes": "/recipes"})
 
+@app.post("/users")
+def register():
+    data = request.get_json(silent=True)
+    if not data:
+        return jsonify({"error": "a JSON body is required"}), 400
+
+    username = (data.get("username") or "").strip()
+    password = data.get("password")
+    email = (data.get("email") or "").strip() if data.get("email") else None
+
+    if not username or not password:
+        return jsonify({"error": "username and password are required"}), 400
+
+    password_hash = generate_password_hash(password)
+
+    db = get_db()
+    try:
+        cur = db.execute(
+            "INSERT INTO users (username, email, password_hash) VALUES (?, ?, ?)",
+            (username, email, password_hash),
+        )
+        db.commit()
+    except sqlite3.IntegrityError:
+        return jsonify({"error": "username or email already exists"}), 409
+
+    user = {
+        "id": cur.lastrowid,
+        "username": username,
+        "email": email,
+    }
+    return jsonify(user), 201
+
+@app.post("/login")
+def login():
+    data = request.get_json(silent=True)
+    if not data:
+        return jsonify({"error": "a JSON body is required"}), 400
+
+    username = (data.get("username") or "").strip()
+    password = data.get("password")
+
+    if not username or not password:
+        return jsonify({"error": "username and password are required"}), 400
+
+    cur = get_db().execute("SELECT id, username, email, password_hash FROM users WHERE username = ?", (username,))
+    row = cur.fetchone()
+    if row is None:
+        return jsonify({"Error": "Authentication Failure"}), 401
+    stored_hash = row["password_hash"]
+    ok = check_password_hash(stored_hash, password)
+    if not ok:
+        return jsonify({"error": "invalid username or password"}), 401
+
+    user = {
+        "id": row["id"],
+        "username": row["username"],
+        "email": row["email"],
+    }
+    return jsonify(user), 200
 
 @app.get("/recipes")
 def list_recipes():

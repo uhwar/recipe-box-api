@@ -3,4 +3,5 @@
   <component name="Black">
     <option name="sdkName" value="Python 3.15 (recipe-box-api)" />
   </component>
+  <component name="ProjectRootManager" version="2" project-jdk-name="Python 3.14 (recipe-box-api)" project-jdk-type="Python SDK" />
 </project>
