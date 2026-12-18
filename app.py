@@ -8,7 +8,17 @@ That is the point: you will add both, lesson by lesson, in Units 2 and 3.
 import sqlite3
 from werkzeug.security import generate_password_hash, check_password_hash
 from flask import Flask, g, jsonify, request
+import os
+from dotenv import load_dotenv
+import jwt
+from datetime import datetime, timedelta, timezone
 
+
+
+
+load_dotenv()
+JWT_SECRET = os.getenv("JWT_SECRET")
+print("JWT_SECRET in app:", repr(JWT_SECRET))
 DATABASE = "recipes.db"
 
 app = Flask(__name__)
@@ -43,7 +53,7 @@ def recipe_to_dict(row):
 def hello():
     return jsonify({"message": "Recipe Box API", "recipes": "/recipes"})
 
-@app.post("/users")
+@app.post("/register")
 def register():
     data = request.get_json(silent=True)
     if not data:
@@ -62,7 +72,7 @@ def register():
     try:
         cur = db.execute(
             "INSERT INTO users (username, email, password_hash) VALUES (?, ?, ?)",
-            (username, email, password_hash),
+            (username, email, password_hash,)
         )
         db.commit()
     except sqlite3.IntegrityError:
@@ -101,7 +111,15 @@ def login():
         "username": row["username"],
         "email": row["email"],
     }
-    return jsonify(user), 200
+    expires_at = datetime.now(timezone.utc) + timedelta(hours=1)
+    payload = {
+    "sub": str(row["id"]),
+    "exp": int(expires_at.timestamp()),
+    }
+
+    token = jwt.encode(payload, JWT_SECRET, algorithm="HS256")
+
+    return jsonify({"user": user, "token": token}), 200
 
 @app.get("/recipes")
 def list_recipes():
