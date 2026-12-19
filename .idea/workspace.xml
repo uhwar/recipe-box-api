@@ -5,6 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa73d84f-0526-417b-a305-e399372fbb26" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/recipe-box-api.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/recipe-box-api.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/app.py" beforeDir="false" afterPath="$PROJECT_DIR$/app.py" afterDir="false" />
     </list>
@@ -14,7 +15,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="13" />
+    <option name="cachedIndexableFilesCount" value="19" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -28,7 +29,7 @@
   <component name="GithubPullRequestsUISettings">{
   &quot;selectedUrlAndAccountId&quot;: {
     &quot;url&quot;: &quot;https://github.com/uhwar/recipe-box-api.git&quot;,
-    &quot;accountId&quot;: &quot;c10b3a6f-d126-49ae-98c1-af50404ba088&quot;
+    &quot;accountId&quot;: &quot;628a382c-28fa-4bcd-a22d-d2118070c64c&quot;
   }
 }</component>
   <component name="McpProjectServerCommands">
@@ -37,61 +38,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000003851432473" />
-      <entry key="S5" value="1.0040688994234142" />
-      <entry key="S10" value="1.0907248886589813" />
-      <entry key="S30" value="2.2408327729974005" />
-      <entry key="S60" value="5.354830575019981" />
-      <entry key="M2" value="11.001970807354626" />
-      <entry key="M5" value="20.335873769456395" />
-      <entry key="M10" value="36.545122068534894" />
-      <entry key="M15" value="53.382800024770205" />
-      <entry key="M30" value="87.92823677826325" />
-      <entry key="H1" value="117.60890388485225" />
-      <entry key="H2" value="137.2388622699003" />
-      <entry key="H4" value="148.55104227656935" />
-      <entry key="D1" value="158.8413840148852" />
-      <entry key="W1" value="160.68950793757026" />
+      <entry key="MS100" value="1.952199264619974" />
+      <entry key="MS500" value="3.7031421016185395" />
+      <entry key="S2" value="11.740871485390556" />
+      <entry key="S5" value="18.59945067280451" />
+      <entry key="S10" value="22.256363027709096" />
+      <entry key="S30" value="25.902236039939652" />
+      <entry key="S60" value="29.05829252777936" />
+      <entry key="M2" value="34.472521815357155" />
+      <entry key="M5" value="51.901716306256056" />
+      <entry key="M10" value="77.11974442091902" />
+      <entry key="M15" value="98.55552724890606" />
+      <entry key="M30" value="143.2924306328751" />
+      <entry key="H1" value="184.82155603440313" />
+      <entry key="H2" value="213.9772611403827" />
+      <entry key="H4" value="231.37179500357965" />
+      <entry key="D1" value="247.5606518112541" />
+      <entry key="W1" value="250.50437147604137" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.82485434964466E-309" />
-      <entry key="S5" value="3.1951502309699464E-124" />
-      <entry key="S10" value="1.7874983163544361E-62" />
-      <entry key="S30" value="2.6146599449617418E-21" />
-      <entry key="S60" value="5.113374565745934E-11" />
-      <entry key="M2" value="7.15078636636973E-6" />
-      <entry key="M5" value="0.008744631669348846" />
-      <entry key="M10" value="0.09351273533240717" />
-      <entry key="M15" value="0.20602211461260386" />
-      <entry key="M30" value="0.4538965902191864" />
-      <entry key="H1" value="0.6737184799448399" />
-      <entry key="H2" value="0.8208035574635631" />
-      <entry key="H4" value="0.9059820955535282" />
-      <entry key="D1" value="0.9836787037098316" />
-      <entry key="W1" value="0.9976519102472851" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="2.0881600891743147E-172" />
+      <entry key="S10" value="1.4450467429029077E-86" />
+      <entry key="S30" value="2.4357196427021535E-29" />
+      <entry key="S60" value="4.935301047253501E-15" />
+      <entry key="M2" value="7.025169782470364E-8" />
+      <entry key="M5" value="0.0013761403525395358" />
+      <entry key="M10" value="0.03709636575918904" />
+      <entry key="M15" value="0.11122973689887251" />
+      <entry key="M30" value="0.3335112245470494" />
+      <entry key="H1" value="0.5775043069510811" />
+      <entry key="H2" value="0.7599370414390136" />
+      <entry key="H4" value="0.8717436787490997" />
+      <entry key="D1" value="0.9773830455482803" />
+      <entry key="W1" value="0.996737242858654" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="3.3906657454169093E-6" />
-      <entry key="MS500" value="0.08054841440531346" />
-      <entry key="S2" value="0.5327389596826426" />
-      <entry key="S5" value="0.7808266149248412" />
-      <entry key="S10" value="0.9659602794926104" />
-      <entry key="S30" value="2.1825470617438762" />
-      <entry key="S60" value="5.319399123738033" />
-      <entry key="M2" value="10.98180399876036" />
-      <entry key="M5" value="20.33556661429921" />
-      <entry key="M10" value="36.633261298871325" />
-      <entry key="M15" value="53.58464216438651" />
-      <entry key="M30" value="88.37943393170433" />
-      <entry key="H1" value="118.28101314842193" />
-      <entry key="H2" value="138.0587759040154" />
-      <entry key="H4" value="149.45655490683487" />
-      <entry key="D1" value="159.8249807670104" />
-      <entry key="W1" value="161.68714804543436" />
+      <entry key="MS100" value="1.8850603038708014" />
+      <entry key="MS500" value="3.654414221504727" />
+      <entry key="S2" value="11.702539441967826" />
+      <entry key="S5" value="18.576862266804252" />
+      <entry key="S10" value="22.243249282559276" />
+      <entry key="S30" value="25.896685515797774" />
+      <entry key="S60" value="29.053960837549443" />
+      <entry key="M2" value="34.46689344550658" />
+      <entry key="M5" value="51.89303247568793" />
+      <entry key="M10" value="77.14669497740664" />
+      <entry key="M15" value="98.65784013178474" />
+      <entry key="M30" value="143.6197809028921" />
+      <entry key="H1" value="185.3953362607688" />
+      <entry key="H2" value="214.73513150055126" />
+      <entry key="H4" value="232.24244711257603" />
+      <entry key="D1" value="248.53784414627546" />
+      <entry key="W1" value="251.50108124967954" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -119,7 +120,6 @@
     &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
     &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
     &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;editor.preferences.fonts.default&quot;,
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
 }</component>
@@ -137,6 +137,7 @@
       <option name="IS_MODULE_SDK" value="true" />
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
       <option name="RUN_TOOL" value="" />
       <option name="SCRIPT_NAME" value="$PROJECT_DIR$/app.py" />
       <option name="PARAMETERS" value="" />
@@ -156,7 +157,7 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-python-sdk-ca5e2b39c7df-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.308" />
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
       </set>
     </attachedChunks>
   </component>

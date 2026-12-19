@@ -111,10 +111,11 @@ def login():
         "username": row["username"],
         "email": row["email"],
     }
-    expires_at = datetime.now(timezone.utc) + timedelta(hours=1)
+    exp_ts = int((datetime.now(timezone.utc) + timedelta(seconds=30)).timestamp())
+
     payload = {
-    "sub": str(row["id"]),
-    "exp": int(expires_at.timestamp()),
+        "sub": str(row["id"]),
+        "exp": exp_ts,
     }
 
     token = jwt.encode(payload, JWT_SECRET, algorithm="HS256")
@@ -187,6 +188,8 @@ def update_recipe(recipe_id):
     token = auth_header.removeprefix("Bearer ").strip()
     try:
         payload = jwt.decode(token, JWT_SECRET, algorithms=[JWT_ALGORITHM])
+    except jwt.ExpiredSignatureError:
+        return jsonify({"error": "token expired, please login again"}), 401
     except jwt.PyJWTError:
         return jsonify({"error": "invalid token"}), 401
     user_id = payload.get("sub")

@@ -1,0 +1,141 @@
+Index: .idea/workspace.xml
+IDEA additional info:
+Subsystem: com.intellij.openapi.diff.impl.patch.BaseRevisionTextPatchEP
+<+><?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<project version=\"4\">\n  <component name=\"AutoImportSettings\">\n    <option name=\"autoReloadType\" value=\"SELECTIVE\" />\n  </component>\n  <component name=\"ChangeListManager\">\n    <list default=\"true\" id=\"fa73d84f-0526-417b-a305-e399372fbb26\" name=\"Changes\" comment=\"\">\n      <change afterPath=\"$PROJECT_DIR$/security_notes.md\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/init_db.py\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/init_db.py\" afterDir=\"false\" />\n      <change beforePath=\"$PROJECT_DIR$/requirements.txt\" beforeDir=\"false\" afterPath=\"$PROJECT_DIR$/requirements.txt\" afterDir=\"false\" />\n    </list>\n    <option name=\"SHOW_DIALOG\" value=\"false\" />\n    <option name=\"HIGHLIGHT_CONFLICTS\" value=\"true\" />\n    <option name=\"HIGHLIGHT_NON_ACTIVE_CHANGELIST\" value=\"false\" />\n    <option name=\"LAST_RESOLUTION\" value=\"IGNORE\" />\n  </component>\n  <component name=\"EmbeddingIndexingInfo\">\n    <option name=\"cachedIndexableFilesCount\" value=\"13\" />\n  </component>\n  <component name=\"Git.Settings\">\n    <option name=\"RECENT_GIT_ROOT_PATH\" value=\"$PROJECT_DIR$\" />\n  </component>\n  <component name=\"GitHubPullRequestSearchHistory\">{\n  &quot;lastFilter&quot;: {\n    &quot;state&quot;: &quot;OPEN&quot;,\n    &quot;assignee&quot;: &quot;uhwar&quot;\n  }\n}</component>\n  <component name=\"GithubPullRequestsUISettings\">{\n  &quot;selectedUrlAndAccountId&quot;: {\n    &quot;url&quot;: &quot;https://github.com/uhwar/recipe-box-api.git&quot;,\n    &quot;accountId&quot;: &quot;628a382c-28fa-4bcd-a22d-d2118070c64c&quot;\n  }\n}</component>\n  <component name=\"McpProjectServerCommands\">\n    <commands />\n    <urls />\n  </component>\n  <component name=\"NextEditCompletionFeaturesState\">\n    <decayedCancelled>\n      <entry key=\"MS100\" value=\"1.0\" />\n      <entry key=\"MS500\" value=\"1.0\" />\n      <entry key=\"S2\" value=\"1.0000003851432473\" />\n      <entry key=\"S5\" value=\"1.0040688994234142\" />\n      <entry key=\"S10\" value=\"1.0907248886589813\" />\n      <entry key=\"S30\" value=\"2.2408327729974005\" />\n      <entry key=\"S60\" value=\"5.354830575019981\" />\n      <entry key=\"M2\" value=\"11.001970807354626\" />\n      <entry key=\"M5\" value=\"20.335873769456395\" />\n      <entry key=\"M10\" value=\"36.545122068534894\" />\n      <entry key=\"M15\" value=\"53.382800024770205\" />\n      <entry key=\"M30\" value=\"87.92823677826325\" />\n      <entry key=\"H1\" value=\"117.60890388485225\" />\n      <entry key=\"H2\" value=\"137.2388622699003\" />\n      <entry key=\"H4\" value=\"148.55104227656935\" />\n      <entry key=\"D1\" value=\"158.8413840148852\" />\n      <entry key=\"W1\" value=\"160.68950793757026\" />\n    </decayedCancelled>\n    <decayedSelected>\n      <entry key=\"MS100\" value=\"0.0\" />\n      <entry key=\"MS500\" value=\"0.0\" />\n      <entry key=\"S2\" value=\"1.82485434964466E-309\" />\n      <entry key=\"S5\" value=\"3.1951502309699464E-124\" />\n      <entry key=\"S10\" value=\"1.7874983163544361E-62\" />\n      <entry key=\"S30\" value=\"2.6146599449617418E-21\" />\n      <entry key=\"S60\" value=\"5.113374565745934E-11\" />\n      <entry key=\"M2\" value=\"7.15078636636973E-6\" />\n      <entry key=\"M5\" value=\"0.008744631669348846\" />\n      <entry key=\"M10\" value=\"0.09351273533240717\" />\n      <entry key=\"M15\" value=\"0.20602211461260386\" />\n      <entry key=\"M30\" value=\"0.4538965902191864\" />\n      <entry key=\"H1\" value=\"0.6737184799448399\" />\n      <entry key=\"H2\" value=\"0.8208035574635631\" />\n      <entry key=\"H4\" value=\"0.9059820955535282\" />\n      <entry key=\"D1\" value=\"0.9836787037098316\" />\n      <entry key=\"W1\" value=\"0.9976519102472851\" />\n    </decayedSelected>\n    <decayedShown>\n      <entry key=\"MS100\" value=\"3.3906657454169093E-6\" />\n      <entry key=\"MS500\" value=\"0.08054841440531346\" />\n      <entry key=\"S2\" value=\"0.5327389596826426\" />\n      <entry key=\"S5\" value=\"0.7808266149248412\" />\n      <entry key=\"S10\" value=\"0.9659602794926104\" />\n      <entry key=\"S30\" value=\"2.1825470617438762\" />\n      <entry key=\"S60\" value=\"5.319399123738033\" />\n      <entry key=\"M2\" value=\"10.98180399876036\" />\n      <entry key=\"M5\" value=\"20.33556661429921\" />\n      <entry key=\"M10\" value=\"36.633261298871325\" />\n      <entry key=\"M15\" value=\"53.58464216438651\" />\n      <entry key=\"M30\" value=\"88.37943393170433\" />\n      <entry key=\"H1\" value=\"118.28101314842193\" />\n      <entry key=\"H2\" value=\"138.0587759040154\" />\n      <entry key=\"H4\" value=\"149.45655490683487\" />\n      <entry key=\"D1\" value=\"159.8249807670104\" />\n      <entry key=\"W1\" value=\"161.68714804543436\" />\n    </decayedShown>\n  </component>\n  <component name=\"ProjectColorInfo\">{\n  &quot;associatedIndex&quot;: 6,\n  &quot;fromUser&quot;: false\n}</component>\n  <component name=\"ProjectId\" id=\"3NQv25yF7xtgHU64fyi9N2MEaUy\" />\n  <component name=\"ProjectViewState\">\n    <option name=\"hideEmptyMiddlePackages\" value=\"true\" />\n    <option name=\"showLibraryContents\" value=\"true\" />\n  </component>\n  <component name=\"PropertiesComponent\">{\n  &quot;keyToString&quot;: {\n    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,\n    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,\n    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,\n    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,\n    &quot;git-widget-placeholder&quot;: &quot;main&quot;,\n    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,\n    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,\n    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,\n    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,\n    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,\n    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,\n    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;\n  }\n}</component>\n  <component name=\"RunManager\">\n    <configuration name=\"app\" type=\"PythonConfigurationType\" factoryName=\"Python\" temporary=\"true\" nameIsGenerated=\"true\">\n      <module name=\"recipe-box-api\" />\n      <option name=\"ENV_FILES\" value=\"\" />\n      <option name=\"INTERPRETER_OPTIONS\" value=\"\" />\n      <option name=\"PARENT_ENVS\" value=\"true\" />\n      <envs>\n        <env name=\"PYTHONUNBUFFERED\" value=\"1\" />\n      </envs>\n      <option name=\"SDK_HOME\" value=\"\" />\n      <option name=\"WORKING_DIRECTORY\" value=\"$PROJECT_DIR$\" />\n      <option name=\"IS_MODULE_SDK\" value=\"true\" />\n      <option name=\"ADD_CONTENT_ROOTS\" value=\"true\" />\n      <option name=\"ADD_SOURCE_ROOTS\" value=\"true\" />\n      <option name=\"DEBUG_JUST_MY_CODE\" value=\"false\" />\n      <option name=\"RUN_TOOL\" value=\"\" />\n      <option name=\"SCRIPT_NAME\" value=\"$PROJECT_DIR$/app.py\" />\n      <option name=\"PARAMETERS\" value=\"\" />\n      <option name=\"SHOW_COMMAND_LINE\" value=\"false\" />\n      <option name=\"EMULATE_TERMINAL\" value=\"false\" />\n      <option name=\"MODULE_MODE\" value=\"false\" />\n      <option name=\"REDIRECT_INPUT\" value=\"false\" />\n      <option name=\"INPUT_FILE\" value=\"\" />\n      <method v=\"2\" />\n    </configuration>\n    <recent_temporary>\n      <list>\n        <item itemvalue=\"Python.app\" />\n      </list>\n    </recent_temporary>\n  </component>\n  <component name=\"SharedIndexes\">\n    <attachedChunks>\n      <set>\n        <option value=\"bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152\" />\n      </set>\n    </attachedChunks>\n  </component>\n  <component name=\"TaskManager\">\n    <task active=\"true\" id=\"Default\" summary=\"Default task\">\n      <changelist id=\"fa73d84f-0526-417b-a305-e399372fbb26\" name=\"Changes\" comment=\"\" />\n      <created>1797191896151</created>\n      <option name=\"number\" value=\"Default\" />\n      <option name=\"presentableId\" value=\"Default\" />\n      <updated>1797191896151</updated>\n    </task>\n    <servers />\n  </component>\n  <component name=\"TypeScriptGeneratedFilesManager\">\n    <option name=\"version\" value=\"3\" />\n  </component>\n</project>
+Subsystem: com.intellij.openapi.diff.impl.patch.CharsetEP
+<+>UTF-8
+===================================================================
+diff --git a/.idea/workspace.xml b/.idea/workspace.xml
+--- a/.idea/workspace.xml	(revision 4b8a185bdc2ecf760bd475bf8b48240641d0dce7)
++++ b/.idea/workspace.xml	(date 1797633605305)
+@@ -5,9 +5,7 @@
+   </component>
+   <component name="ChangeListManager">
+     <list default="true" id="fa73d84f-0526-417b-a305-e399372fbb26" name="Changes" comment="">
+-      <change afterPath="$PROJECT_DIR$/security_notes.md" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/init_db.py" beforeDir="false" afterPath="$PROJECT_DIR$/init_db.py" afterDir="false" />
+-      <change beforePath="$PROJECT_DIR$/requirements.txt" beforeDir="false" afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
++      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+     </list>
+     <option name="SHOW_DIALOG" value="false" />
+     <option name="HIGHLIGHT_CONFLICTS" value="true" />
+@@ -15,7 +13,7 @@
+     <option name="LAST_RESOLUTION" value="IGNORE" />
+   </component>
+   <component name="EmbeddingIndexingInfo">
+-    <option name="cachedIndexableFilesCount" value="13" />
++    <option name="cachedIndexableFilesCount" value="15" />
+   </component>
+   <component name="Git.Settings">
+     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+@@ -38,61 +36,61 @@
+   </component>
+   <component name="NextEditCompletionFeaturesState">
+     <decayedCancelled>
+-      <entry key="MS100" value="1.0" />
+-      <entry key="MS500" value="1.0" />
+-      <entry key="S2" value="1.0000003851432473" />
+-      <entry key="S5" value="1.0040688994234142" />
+-      <entry key="S10" value="1.0907248886589813" />
+-      <entry key="S30" value="2.2408327729974005" />
+-      <entry key="S60" value="5.354830575019981" />
+-      <entry key="M2" value="11.001970807354626" />
+-      <entry key="M5" value="20.335873769456395" />
+-      <entry key="M10" value="36.545122068534894" />
+-      <entry key="M15" value="53.382800024770205" />
+-      <entry key="M30" value="87.92823677826325" />
+-      <entry key="H1" value="117.60890388485225" />
+-      <entry key="H2" value="137.2388622699003" />
+-      <entry key="H4" value="148.55104227656935" />
+-      <entry key="D1" value="158.8413840148852" />
+-      <entry key="W1" value="160.68950793757026" />
++      <entry key="MS100" value="1.4319708872543802" />
++      <entry key="MS500" value="3.4161609744246335" />
++      <entry key="S2" value="5.102723880776649" />
++      <entry key="S5" value="5.613844515144312" />
++      <entry key="S10" value="5.802041032527805" />
++      <entry key="S30" value="5.933002033335884" />
++      <entry key="S60" value="6.003261402326278" />
++      <entry key="M2" value="6.897100726490982" />
++      <entry key="M5" value="13.510332459520589" />
++      <entry key="M10" value="28.215540174651007" />
++      <entry key="M15" value="44.309354602457226" />
++      <entry key="M30" value="80.48800017725108" />
++      <entry key="H1" value="114.2480801688469" />
++      <entry key="H2" value="137.66408044760442" />
++      <entry key="H4" value="151.50263159867748" />
++      <entry key="D1" value="164.29341878037962" />
++      <entry key="W1" value="166.6101991072354" />
+     </decayedCancelled>
+     <decayedSelected>
+       <entry key="MS100" value="0.0" />
+       <entry key="MS500" value="0.0" />
+-      <entry key="S2" value="1.82485434964466E-309" />
+-      <entry key="S5" value="3.1951502309699464E-124" />
+-      <entry key="S10" value="1.7874983163544361E-62" />
+-      <entry key="S30" value="2.6146599449617418E-21" />
+-      <entry key="S60" value="5.113374565745934E-11" />
+-      <entry key="M2" value="7.15078636636973E-6" />
+-      <entry key="M5" value="0.008744631669348846" />
+-      <entry key="M10" value="0.09351273533240717" />
+-      <entry key="M15" value="0.20602211461260386" />
+-      <entry key="M30" value="0.4538965902191864" />
+-      <entry key="H1" value="0.6737184799448399" />
+-      <entry key="H2" value="0.8208035574635631" />
+-      <entry key="H4" value="0.9059820955535282" />
+-      <entry key="D1" value="0.9836787037098316" />
+-      <entry key="W1" value="0.9976519102472851" />
++      <entry key="S2" value="0.0" />
++      <entry key="S5" value="3.730099806063893E-150" />
++      <entry key="S10" value="1.93134663022045E-75" />
++      <entry key="S30" value="1.2453365713629276E-25" />
++      <entry key="S60" value="3.528932659265302E-13" />
++      <entry key="M2" value="5.940482016861334E-7" />
++      <entry key="M5" value="0.0032324266166688614" />
++      <entry key="M10" value="0.05685443357090857" />
++      <entry key="M15" value="0.14785734087305277" />
++      <entry key="M30" value="0.3845222241601295" />
++      <entry key="H1" value="0.6200985600371354" />
++      <entry key="H2" value="0.7874633706002687" />
++      <entry key="H4" value="0.8873913288962586" />
++      <entry key="D1" value="0.9802853901821575" />
++      <entry key="W1" value="0.9971595367368828" />
+     </decayedSelected>
+     <decayedShown>
+-      <entry key="MS100" value="3.3906657454169093E-6" />
+-      <entry key="MS500" value="0.08054841440531346" />
+-      <entry key="S2" value="0.5327389596826426" />
+-      <entry key="S5" value="0.7808266149248412" />
+-      <entry key="S10" value="0.9659602794926104" />
+-      <entry key="S30" value="2.1825470617438762" />
+-      <entry key="S60" value="5.319399123738033" />
+-      <entry key="M2" value="10.98180399876036" />
+-      <entry key="M5" value="20.33556661429921" />
+-      <entry key="M10" value="36.633261298871325" />
+-      <entry key="M15" value="53.58464216438651" />
+-      <entry key="M30" value="88.37943393170433" />
+-      <entry key="H1" value="118.28101314842193" />
+-      <entry key="H2" value="138.0587759040154" />
+-      <entry key="H4" value="149.45655490683487" />
+-      <entry key="D1" value="159.8249807670104" />
+-      <entry key="W1" value="161.68714804543436" />
++      <entry key="MS100" value="1.2918832562538867" />
++      <entry key="MS500" value="3.238760911879162" />
++      <entry key="S2" value="5.036376126224927" />
++      <entry key="S5" value="5.5850052116107465" />
++      <entry key="S10" value="5.787213182529038" />
++      <entry key="S30" value="5.9279634973569815" />
++      <entry key="S60" value="6.000487198192842" />
++      <entry key="M2" value="6.894157577837829" />
++      <entry key="M5" value="13.509711088079028" />
++      <entry key="M10" value="28.268873557364163" />
++      <entry key="M15" value="44.454042688128844" />
++      <entry key="M30" value="80.87015084659922" />
++      <entry key="H1" value="114.86665523116314" />
++      <entry key="H2" value="138.45066886394576" />
++      <entry key="H4" value="152.3895525061786" />
++      <entry key="D1" value="165.27362073672626" />
++      <entry key="W1" value="167.6073465952772" />
+     </decayedShown>
+   </component>
+   <component name="ProjectColorInfo">{
