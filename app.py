@@ -71,7 +71,7 @@ def register():
     db = get_db()
     try:
         cur = db.execute(
-            "INSERT INTO users (username, email, password_hash) VALUES (?, ?, ?)",
+            "INSERT INTO users (username, email, password_hash, role) VALUES (?, ?, ?, 'user')",
             (username, email, password_hash,)
         )
         db.commit()
@@ -97,7 +97,7 @@ def login():
     if not username or not password:
         return jsonify({"error": "username and password are required"}), 400
 
-    cur = get_db().execute("SELECT id, username, email, password_hash FROM users WHERE username = ?", (username,))
+    cur = get_db().execute("SELECT id, username, email, role, password_hash FROM users WHERE username = ?", (username,))
     row = cur.fetchone()
     if row is None:
         return jsonify({"Error": "Authentication Failure"}), 401
@@ -111,7 +111,7 @@ def login():
         "username": row["username"],
         "email": row["email"],
     }
-    exp_ts = int((datetime.now(timezone.utc) + timedelta(seconds=30)).timestamp())
+    exp_ts = int((datetime.now(timezone.utc) + timedelta(seconds=100)).timestamp())
 
     payload = {
         "sub": str(row["id"]),
@@ -130,11 +130,35 @@ def list_recipes():
 
 @app.get("/recipes/<int:recipe_id>")
 def get_recipe(recipe_id):
-    row = get_db().execute(
+    db = get_db()
+    row = db.execute(
         "SELECT * FROM recipes WHERE id = ?", (recipe_id,)
     ).fetchone()
     if row is None:
         return jsonify({"error": "recipe not found"}), 404
+
+    # public recipe: anyone can read
+    if row["is_public"]:
+        return jsonify(recipe_to_dict(row))
+
+    # private recipe: need to be authenticated owner
+    auth_header = request.headers.get("Authorization", "")
+    if not auth_header.startswith("Bearer "):
+        return jsonify({"error": "missing or invalid Authorization header"}), 401
+
+    token = auth_header.removeprefix("Bearer ").strip()
+    try:
+        payload = jwt.decode(token, JWT_SECRET, algorithms=[JWT_ALGORITHM])
+    except jwt.PyJWTError:
+        return jsonify({"error": "invalid token"}), 401
+
+    user_id = payload.get("sub")
+    if not user_id:
+        return jsonify({"error": "invalid token payload"}), 401
+
+    if row["owner_id"] != user_id:
+        return jsonify({"error": "you do not own this recipe"}), 403
+
     return jsonify(recipe_to_dict(row))
 
 
@@ -162,13 +186,14 @@ def create_recipe():
     db = get_db()
     try:
         cur = db.execute(
-            "INSERT INTO recipes (title, ingredients, instructions, is_public)"
-            " VALUES (?, ?, ?, ?)",
+            "INSERT INTO recipes (title, ingredients, instructions, is_public, owner_id)"
+            " VALUES (?, ?, ?, ?,?)",
             (
                 data["title"],
                 data["ingredients"],
                 data.get("instructions", ""),
                 1 if data.get("is_public", True) else 0,
+                user_id,
             ),
         )
         db.commit()
@@ -195,7 +220,6 @@ def update_recipe(recipe_id):
     user_id = payload.get("sub")
     if not user_id:
         return jsonify({"error": "invalid token payload"}), 401
-    
     data = request.get_json(silent=True)
     if not data:
         return jsonify({"error": "a JSON body is required"}), 400
@@ -211,6 +235,15 @@ def update_recipe(recipe_id):
         return jsonify({"error": "nothing to update"}), 400
     values.append(recipe_id)
     db = get_db()
+    row = db.execute(
+        "SELECT * FROM recipes WHERE id = ?",
+        (recipe_id,)
+    ).fetchone()
+    if row is None:
+        return jsonify({"error": "recipe not found"}), 404
+
+    if row["owner_id"] != user_id:
+        return jsonify({"error": "you do not own this recipe"}), 403
     try:
         cur = db.execute(
             f"UPDATE recipes SET {', '.join(fields)} WHERE id = ?", values
@@ -242,10 +275,21 @@ def delete_recipe(recipe_id):
         return jsonify({"error": "invalid token payload"}), 401
 
     db = get_db()
+    row = db.execute(
+        "SELECT * FROM recipes WHERE id = ?",
+        (recipe_id,)
+    ).fetchone()
+    if row is None:
+        return jsonify({"error": "recipe not found"}), 404
+
+    if row["owner_id"] != user_id:
+        return jsonify({"error": "you do not own this recipe"}), 403
+
     cur = db.execute("DELETE FROM recipes WHERE id = ?", (recipe_id,))
     db.commit()
     if cur.rowcount == 0:
         return jsonify({"error": "recipe not found"}), 404
+
     return "", 204
 
 if __name__ == "__main__":
